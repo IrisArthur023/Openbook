@@ -1,0 +1,6 @@
+{
+  "name": "Business Productivity Workspace",
+  "description": "Claude-styled productivity application with task management, document and report tools, real-time collaboration, and Google Workspace integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
